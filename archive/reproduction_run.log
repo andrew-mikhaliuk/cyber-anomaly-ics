@@ -1,0 +1,19 @@
+hai-23.05/hai-train1.csv rows 280800 period 2022-08-04 18:00:01 2022-08-08 00:00:00
+hai-23.05/hai-test1.csv rows 54000 period 2022-08-12 16:00:01 2022-08-13 07:00:00
+hai-23.05/hai-test2.csv rows 230400 period 2022-08-17 00:00:01 2022-08-19 16:00:00
+active predictor features 59 / 79
+ridge fit seconds 0.4
+consistency rules 9
+Scored test points. Tuning only on validation.
+baseline F1 0.0519 Recall 0.1326 AP 0.083 episodes 8 / 38 FA/h 0.016
+P F1 0.4093 Recall 0.3429 AP 0.3379 episodes 16 / 38 FA/h 2.189
+C F1 0.0858 Recall 0.7019 AP 0.0645 episodes 28 / 38 FA/h 1.914
+P+C F1 0.3786 Recall 0.2973 AP 0.2876 episodes 15 / 38 FA/h 1.476
+NOISE STEP 0.01
+NOISE CREATED 0.01
+NOISE SCORED 0.01
+NOISE STEP 0.05
+NOISE CREATED 0.05
+NOISE SCORED 0.05
+NOISE COMPLETE
+ALL COMPLETE results 25.0 s

@@ -1,0 +1,136 @@
+{
+  "zip_crc_verified": true,
+  "archive_sha256": "1bd0aeceff643c005ba8660f86b31cccb9e1902996d7372b1adbfaff0d91270b",
+  "member_count": 20,
+  "members_hashes": [
+    {
+      "name": "hai-23.05/hai-test1.csv",
+      "uncompressed_bytes": 31255559,
+      "crc32": "4968f44d",
+      "sha256": "78c7f1d4de1f2ab9ccc2f8c719f80f831033543adb0c81d0d78f84f40838d4be"
+    },
+    {
+      "name": "hai-23.05/hai-test2.csv",
+      "uncompressed_bytes": 132946575,
+      "crc32": "d5ed201e",
+      "sha256": "b2b8dd295aefd87e39260fe43cb4c73ee86d6264b0ac4b0761e7efb0c2b545c3"
+    },
+    {
+      "name": "hai-23.05/hai-train1.csv",
+      "uncompressed_bytes": 162418984,
+      "crc32": "e44d482e",
+      "sha256": "53007b0ba604fbf338e7ac2e08cd81d874b5d1388f3aecb213ddcba5bf2bec4a"
+    },
+    {
+      "name": "hai-23.05/hai-train2.csv",
+      "uncompressed_bytes": 169121615,
+      "crc32": "07663a3a",
+      "sha256": "0e520e82bf78a661ab19ce4967f3c766bd809820f457a9c90c365102d4534c56"
+    },
+    {
+      "name": "hai-23.05/hai-train3.csv",
+      "uncompressed_bytes": 72774793,
+      "crc32": "d41fb28f",
+      "sha256": "bfcec2dc05adea103e7491546b0e28268faaa26d3cc717d10f4595c94b81e85d"
+    },
+    {
+      "name": "hai-23.05/hai-train4.csv",
+      "uncompressed_bytes": 114494940,
+      "crc32": "7c6d5853",
+      "sha256": "56658c83657d42a65db982b864362e0d0ffeb96d1f7b357d5e76e3a5c522d940"
+    },
+    {
+      "name": "hai-23.05/label-test1.csv",
+      "uncompressed_bytes": 1242017,
+      "crc32": "2caa02e5",
+      "sha256": "eaf69edb9c5834bc393afd7bf658b5e408d34fd7bfc3261f80516765fb818fbc"
+    },
+    {
+      "name": "hai-23.05/label-test2.csv",
+      "uncompressed_bytes": 4500018,
+      "crc32": "67e69ce7",
+      "sha256": "8090c44981176e39b0f01a7126a80248ac0b93355c00f9db4d4e2f2106452b92"
+    },
+    {
+      "name": "hai-23.05/summary_label1.txt",
+      "uncompressed_bytes": 1591,
+      "crc32": "4e0b5b1d",
+      "sha256": "9d8fb32ee1e816c88f93c8d661f90a7736802582d3572a1e1ebd953783353da6"
+    },
+    {
+      "name": "hai-23.05/summary_label2.txt",
+      "uncompressed_bytes": 2911,
+      "crc32": "50bcda13",
+      "sha256": "b564024a105981415a81dd1b338a48ad7ad5be511849884232540f1a6550e5c1"
+    },
+    {
+      "name": "haiend-23.05/end-test1.csv",
+      "uncompressed_bytes": 49351620,
+      "crc32": "b755e20e",
+      "sha256": "e1929829ce3437281eddb97f549121ebc4676384a390136c2b052ce649eb8d58"
+    },
+    {
+      "name": "haiend-23.05/end-test2.csv",
+      "uncompressed_bytes": 209737755,
+      "crc32": "60d6abb0",
+      "sha256": "587dc7a73eb92dd119dc7e3f902d2fa308b8af47352d1aa388ea5ef9da63390c"
+    },
+    {
+      "name": "haiend-23.05/end-train1.csv",
+      "uncompressed_bytes": 256552242,
+      "crc32": "6f0b9f3f",
+      "sha256": "112ab5a553e53b14f48e6fc7c8b81a844ee82c2bf3284cc422345e129b3af476"
+    },
+    {
+      "name": "haiend-23.05/end-train2.csv",
+      "uncompressed_bytes": 266924893,
+      "crc32": "29b32fa5",
+      "sha256": "7f2367efabbb2fa5a65ef1e95c06b687c47836577f7b2e7fbee6238e00e41855"
+    },
+    {
+      "name": "haiend-23.05/end-train3.csv",
+      "uncompressed_bytes": 115378733,
+      "crc32": "7aa19b0a",
+      "sha256": "92dbb6a92a4f05cbd5cf9d6d9747a9e9938d544ef7fe1edb1954cabce52a4c08"
+    },
+    {
+      "name": "haiend-23.05/end-train4.csv",
+      "uncompressed_bytes": 180186249,
+      "crc32": "e43b9116",
+      "sha256": "b995dabac6321a34e5b69bdd01abec08f7f844dbdc489bdb5f9935a8da0b2038"
+    },
+    {
+      "name": "haiend-23.05/label-test1.csv",
+      "uncompressed_bytes": 1242017,
+      "crc32": "2caa02e5",
+      "sha256": "eaf69edb9c5834bc393afd7bf658b5e408d34fd7bfc3261f80516765fb818fbc"
+    },
+    {
+      "name": "haiend-23.05/label-test2.csv",
+      "uncompressed_bytes": 4500018,
+      "crc32": "67e69ce7",
+      "sha256": "8090c44981176e39b0f01a7126a80248ac0b93355c00f9db4d4e2f2106452b92"
+    },
+    {
+      "name": "haiend-23.05/summary_label1.txt",
+      "uncompressed_bytes": 1591,
+      "crc32": "4e0b5b1d",
+      "sha256": "9d8fb32ee1e816c88f93c8d661f90a7736802582d3572a1e1ebd953783353da6"
+    },
+    {
+      "name": "haiend-23.05/summary_label2.txt",
+      "uncompressed_bytes": 2911,
+      "crc32": "50bcda13",
+      "sha256": "b564024a105981415a81dd1b338a48ad7ad5be511849884232540f1a6550e5c1"
+    }
+  ],
+  "test2_attack_episodes": 38,
+  "n_rows": 230400,
+  "audit_elapsed_s": 13.702,
+  "protocol_caveats": [
+    "Time-stamp in label-test2.csv has minute precision, align by row order and check matching minute sequence.",
+    "Missingness/noise stress tests are simulated on real-data samples, not recorded faults.",
+    "C is empirical command-feedback consistency, not proven plant conservation law.",
+    "Operational false alarm count ignores any alert run that overlaps an attack; reported fraction of normal time flagged is equally necessary."
+  ]
+}

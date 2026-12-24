@@ -1,0 +1,12 @@
+{
+  "n_boot": 4000,
+  "attack_anchored_blocks": 38,
+  "comparison": "P+C minus P, fixed test2 predictions",
+  "observed_f1_delta": -0.0306915168557495,
+  "percentile_95ci": [
+    -0.06165290704067763,
+    -0.007468783919188738
+  ],
+  "fraction_positive": 0.00225,
+  "caveat": "Blocks formed from labeled episodes: bootstrap is a descriptive uncertainty analysis; not significance proof. Thresholds were frozen before test2."
+}
