@@ -1,0 +1,25 @@
+hai-23.05/hai-train1.csv rows 280800 period 2022-08-04 18:00:01 2022-08-08 00:00:00
+hai-23.05/hai-test1.csv rows 54000 period 2022-08-12 16:00:01 2022-08-13 07:00:00
+hai-23.05/hai-test2.csv rows 230400 period 2022-08-17 00:00:01 2022-08-19 16:00:00
+active predictor features 59 / 79
+ridge fit seconds 0.3
+consistency rules 9
+Scored test points. Tuning only on validation.
+baseline F1 0.0519 Recall 0.1326 AP 0.083 episodes 8 / 38 FA/h 0.016
+P F1 0.4093 Recall 0.3429 AP 0.3379 episodes 16 / 38 FA/h 2.189
+C F1 0.0858 Recall 0.7019 AP 0.0645 episodes 28 / 38 FA/h 1.914
+P+C F1 0.3786 Recall 0.2973 AP 0.2876 episodes 15 / 38 FA/h 1.476
+NOISE STEP 0.01
+NOISE CREATED 0.01
+NOISE SCORED 0.01
+NOISE STEP 0.05
+NOISE CREATED 0.05
+NOISE SCORED 0.05
+NOISE COMPLETE
+ALL COMPLETE legacy 17.8 s
+PASS 10 members; 230400 test rows; 38 attacks; paired {'n_boot': 4000, 'attack_anchored_blocks': 38, 'comparison': 'P+C minus P, fixed test2 predictions', 'observed_f1_delta': -0.0306915168557495, 'percentile_95ci': [-0.06165290704067763, -0.007468783919188738], 'fraction_positive': 0.00225, 'caveat': 'Blocks formed from labeled episodes: bootstrap is a descriptive uncertainty analysis; not significance proof. Thresholds were frozen before test2.'}
+   model      n  positive_points       f1  precision   recall   pr_auc  flagged_normal_fraction  total_alert_runs  completely_normal_alert_runs  false_alerts_per_normal_hour  attacks_detected
+baseline 230400             8403 0.051898   0.032265 0.132572 0.082987                 0.150511                 7                             1                      0.016216                 8
+       P 230400             8403 0.409291   0.507665 0.342854 0.337893                 0.012586               160                           135                      2.189219                16
+       C 230400             8403 0.085820   0.045704 0.701892 0.064453                 0.554733               149                           118                      1.913539                28
+     P+C 230400             8403 0.378600   0.521177 0.297275 0.287621                 0.010338               116                            91                      1.475696                15

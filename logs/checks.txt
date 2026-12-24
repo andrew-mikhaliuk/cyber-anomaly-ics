@@ -1,0 +1,7 @@
+PASS all 18 prediction series, confusion counts, ranking scores, hit counts and delays
+PASS 744 paired estimates and CI zero flags
+PASS labels and selection under cap
+PASS 240 stress cases and 144 single-tag perturbations
+abstract 1 1574
+abstract 2 1505
+PASS abstract figures, all 5 tables, conclusion differences, 4 equations, 3 figures

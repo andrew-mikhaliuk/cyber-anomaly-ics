@@ -1,0 +1,13 @@
+[{'split': 1, 'raw': 54000, 'label': 54000, 'raw_missing': 0, 'labels_missing': 0, 'raw_timestamp_duplicates': np.int64(0), 'label_timestamp_repeats': np.int64(0), 'repeated_label_rows': np.int64(0), 'order_ok': True, 'minute_groups': 901, 'full_minutes': np.int64(899), 'first': np.int64(59), 'last': np.int64(1), 'minute_mismatch': np.int64(0), 'summary_mismatch': np.int64(0), 'positives': np.int64(2981), 'runs': 14, 'reported': 14}, {'split': 2, 'raw': 230400, 'label': 230400, 'raw_missing': 0, 'labels_missing': 0, 'raw_timestamp_duplicates': np.int64(0), 'label_timestamp_repeats': np.int64(226559), 'repeated_label_rows': np.int64(226489), 'order_ok': True, 'minute_groups': 3841, 'full_minutes': np.int64(3839), 'first': np.int64(59), 'last': np.int64(1), 'minute_mismatch': np.int64(0), 'summary_mismatch': np.int64(0), 'positives': np.int64(8403), 'runs': 38, 'reported': 40}]
+archive/predictions_test2.csv identical bytes True
+archive/metrics_test2.csv identical bytes False
+archive/validation_grid.csv identical bytes False
+archive/episode_block_bootstrap.csv identical bytes True
+archive/robustness_noise.csv identical bytes True
+archive/observed_onoff_subgroups.csv identical bytes True
+archive/operational_diagnostics.csv identical bytes True
+archive/robustness_missing.csv identical bytes True
+archive/sensitivity_validation.csv identical bytes False
+archive/episode_detection_test2.csv identical bytes True
+archive/tank.csv identical bytes True
+roundoff 23 9.2148511043888e-15
