@@ -1,0 +1,5 @@
+model,original_AP,stored_AP,diff,trapezoid_stored,reason
+baseline,0.0829590646592988,0.0829868589041082,2.779424480940651e-05,0.0838546188309866,float32 score ties vs full precision; trapezoidal area uses different interpolation
+P,0.3378933997727874,0.3378934107319707,1.0959183338599132e-08,0.3378547456534047,float32 score ties vs full precision; trapezoidal area uses different interpolation
+C,0.0644526037937528,0.0644527175309066,1.1373715380624816e-07,0.0644236590882421,float32 score ties vs full precision; trapezoidal area uses different interpolation
+P+C,0.2876205593932631,0.2876206382306112,7.883734809421838e-08,0.2875727029575195,float32 score ties vs full precision; trapezoidal area uses different interpolation

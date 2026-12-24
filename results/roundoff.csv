@@ -1,0 +1,24 @@
+file,row0,column,original,reproduced,delta,reason,impact
+metrics_test2.csv,1,threshold,0.6258685077665047,0.6258685077664982,-6.5503158452884236e-15,floating-point implementation / environment; exact operation not isolated,no changed binary decisions
+metrics_test2.csv,3,threshold,0.693686192967162,0.6936861929671583,-3.774758283725532e-15,floating-point implementation / environment; exact operation not isolated,no changed binary decisions
+validation_grid.csv,3,threshold,0.17039518004386875,0.17039518004387208,3.3306690738754696e-15,floating-point implementation / environment; exact operation not isolated,no changed binary decisions
+validation_grid.csv,4,threshold,0.7569682508080304,0.7569682508080212,-9.2148511043888e-15,floating-point implementation / environment; exact operation not isolated,no changed binary decisions
+validation_grid.csv,5,threshold,0.6258685077665047,0.6258685077664982,-6.5503158452884236e-15,floating-point implementation / environment; exact operation not isolated,no changed binary decisions
+validation_grid.csv,9,threshold,0.09442858412903105,0.09442858412903277,1.7208456881689926e-15,floating-point implementation / environment; exact operation not isolated,no changed binary decisions
+validation_grid.csv,10,threshold,0.5473902041477449,0.5473902041477448,-1.1102230246251565e-16,floating-point implementation / environment; exact operation not isolated,no changed binary decisions
+validation_grid.csv,11,threshold,0.3967201989653477,0.3967201989653495,1.7763568394002505e-15,floating-point implementation / environment; exact operation not isolated,no changed binary decisions
+validation_grid.csv,12,threshold,0.13176695627510518,0.13176695627510684,1.6653345369377348e-15,floating-point implementation / environment; exact operation not isolated,no changed binary decisions
+validation_grid.csv,13,threshold,0.4772539919580855,0.4772539919580856,1.1102230246251565e-16,floating-point implementation / environment; exact operation not isolated,no changed binary decisions
+validation_grid.csv,14,threshold,0.7609591779224485,0.7609591779224476,-8.881784197001252e-16,floating-point implementation / environment; exact operation not isolated,no changed binary decisions
+validation_grid.csv,15,threshold,0.8405443803973528,0.8405443803973516,-1.2212453270876722e-15,floating-point implementation / environment; exact operation not isolated,no changed binary decisions
+validation_grid.csv,16,threshold,0.8094358082347272,0.8094358082347285,1.3322676295501878e-15,floating-point implementation / environment; exact operation not isolated,no changed binary decisions
+validation_grid.csv,17,threshold,0.693686192967162,0.6936861929671583,-3.774758283725532e-15,floating-point implementation / environment; exact operation not isolated,no changed binary decisions
+sensitivity_validation.csv,0,threshold,0.09442858412903105,0.09442858412903277,1.7208456881689926e-15,floating-point implementation / environment; exact operation not isolated,no changed binary decisions
+sensitivity_validation.csv,1,threshold,0.5473902041477449,0.5473902041477448,-1.1102230246251565e-16,floating-point implementation / environment; exact operation not isolated,no changed binary decisions
+sensitivity_validation.csv,2,threshold,0.3967201989653477,0.3967201989653495,1.7763568394002505e-15,floating-point implementation / environment; exact operation not isolated,no changed binary decisions
+sensitivity_validation.csv,3,threshold,0.13176695627510518,0.13176695627510684,1.6653345369377348e-15,floating-point implementation / environment; exact operation not isolated,no changed binary decisions
+sensitivity_validation.csv,4,threshold,0.4772539919580855,0.4772539919580856,1.1102230246251565e-16,floating-point implementation / environment; exact operation not isolated,no changed binary decisions
+sensitivity_validation.csv,5,threshold,0.7609591779224485,0.7609591779224476,-8.881784197001252e-16,floating-point implementation / environment; exact operation not isolated,no changed binary decisions
+sensitivity_validation.csv,6,threshold,0.8405443803973528,0.8405443803973516,-1.2212453270876722e-15,floating-point implementation / environment; exact operation not isolated,no changed binary decisions
+sensitivity_validation.csv,7,threshold,0.8094358082347272,0.8094358082347285,1.3322676295501878e-15,floating-point implementation / environment; exact operation not isolated,no changed binary decisions
+sensitivity_validation.csv,8,threshold,0.693686192967162,0.6936861929671583,-3.774758283725532e-15,floating-point implementation / environment; exact operation not isolated,no changed binary decisions
