@@ -1,0 +1,154 @@
+{
+  "seed": 20261119,
+  "alpha_N": null,
+  "beta_P": 0.5,
+  "gamma_C": 0.5,
+  "N_available": false,
+  "normal_val_quantile": 0.995,
+  "train_only_parameters": true,
+  "trailing_window_samples": 3,
+  "dataset": {
+    "kind": "synthetic",
+    "n": 51840,
+    "n_train": 28800,
+    "n_val": 10080,
+    "n_test": 12960,
+    "n_test_positives": 1277,
+    "features": [
+      "level_m",
+      "inflow_Lps",
+      "outflow_Lps"
+    ],
+    "num_attack_episodes": 18,
+    "file_hashes": {},
+    "C_semantics": "C_mass_balance_physical",
+    "units": {
+      "sample_period_seconds": 60
+    }
+  },
+  "runtime": {
+    "wall_seconds": 0.364,
+    "peak_rss_MiB": 199.9
+  },
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  },
+  "thresholds": {
+    "baseline": 0.35413315450754057,
+    "P": 0.3316606537259284,
+    "C": 0.3337679982743218,
+    "hybrid": 0.3080645948695641
+  },
+  "metrics": {
+    "baseline": {
+      "precision": 0.6196319018404908,
+      "recall": 0.711824588880188,
+      "f1": 0.6625364431486881,
+      "fpr": 0.04776170504151331,
+      "fnr": 0.28817541111981204,
+      "pr_auc": 0.8137227537362761,
+      "fp_points": 558,
+      "false_alarm_events": 27,
+      "false_alarms_per_hour": 0.13866301463665154,
+      "attack_episodes": 18,
+      "detected_episodes": 16,
+      "episode_recall": 0.8888888888888888,
+      "median_detection_delay_sec": 120.0,
+      "threshold": 0.35413315450754057,
+      "n": 12960,
+      "positives": 1277,
+      "bootstrap_95pct_f1_block": [
+        0.5210080874410142,
+        0.8022953862692237
+      ],
+      "bootstrap_95pct_episode_recall": [
+        0.7486111111111111,
+        1.0
+      ]
+    },
+    "P": {
+      "precision": 0.7897691827822833,
+      "recall": 0.9913860610806577,
+      "f1": 0.8791666666666667,
+      "fpr": 0.028845330822562697,
+      "fnr": 0.008613938919342208,
+      "pr_auc": 0.91941293957262,
+      "fp_points": 337,
+      "false_alarm_events": 79,
+      "false_alarms_per_hour": 0.40571770949242486,
+      "attack_episodes": 18,
+      "detected_episodes": 18,
+      "episode_recall": 1.0,
+      "median_detection_delay_sec": 60.0,
+      "threshold": 0.3316606537259284,
+      "n": 12960,
+      "positives": 1277,
+      "bootstrap_95pct_f1_block": [
+        0.8177860180314385,
+        0.9242764335111957
+      ],
+      "bootstrap_95pct_episode_recall": [
+        1.0,
+        1.0
+      ]
+    },
+    "C": {
+      "precision": 0.8868832731648616,
+      "recall": 0.577133907595928,
+      "f1": 0.6992409867172675,
+      "fpr": 0.008045878627064967,
+      "fnr": 0.422866092404072,
+      "pr_auc": 0.6444489502609574,
+      "fp_points": 94,
+      "false_alarm_events": 55,
+      "false_alarms_per_hour": 0.282461696482068,
+      "attack_episodes": 18,
+      "detected_episodes": 11,
+      "episode_recall": 0.6111111111111112,
+      "median_detection_delay_sec": 120.0,
+      "threshold": 0.3337679982743218,
+      "n": 12960,
+      "positives": 1277,
+      "bootstrap_95pct_f1_block": [
+        0.49353459271492056,
+        0.8293302944641318
+      ],
+      "bootstrap_95pct_episode_recall": [
+        0.3888888888888889,
+        0.8333333333333334
+      ]
+    },
+    "hybrid": {
+      "precision": 0.8483827493261455,
+      "recall": 0.9859044635865309,
+      "f1": 0.9119884099963781,
+      "fpr": 0.01925875203286827,
+      "fnr": 0.014095536413469069,
+      "pr_auc": 0.9439529661079612,
+      "fp_points": 225,
+      "false_alarm_events": 71,
+      "false_alarms_per_hour": 0.3646323718223059,
+      "attack_episodes": 18,
+      "detected_episodes": 18,
+      "episode_recall": 1.0,
+      "median_detection_delay_sec": 60.0,
+      "threshold": 0.3080645948695641,
+      "n": 12960,
+      "positives": 1277,
+      "bootstrap_95pct_f1_block": [
+        0.8740893260238634,
+        0.9375995450039623
+      ],
+      "bootstrap_95pct_episode_recall": [
+        1.0,
+        1.0
+      ]
+    }
+  }
+}
