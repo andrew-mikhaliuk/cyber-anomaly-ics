@@ -1,0 +1,10 @@
+{
+  "observed_F1_difference_hybrid_minus_P": -0.0306915168557495,
+  "paired_hourly_block_bootstrap_95ci": [
+    -0.0722860945373931,
+    0.0015400509239724537
+  ],
+  "bootstrap_n": 600,
+  "independent_hourly_blocks": 64,
+  "limitations": "Hourly blocks can divide episodes; interval is descriptive, not proof of significance."
+}
