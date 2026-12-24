@@ -1,0 +1,17 @@
+{
+ "design":"Retrospective, test2 results of previous analysis known. Repeated analysis, no point adjustment. Protocol fixed before revised runs.",
+ "hypothesis":"Adding empirical consistency C improves point F1 relative to P at the same validation cap",
+ "primary":"best interior mixture minus best pure P, independent validation tuning. Also report global winner including endpoints and matched P-lag/lambda/window comparison",
+ "data":"HAI 23.05, train1 first 80% fit, tail calibration; test1 validation; test2 report only. No state across sets. Same 59 active tags as original for B,P,PCA,IF. C uses nine fixed pairs.",
+ "lag":[1,5,15],"alpha":[10,100,1000],"beta":[0,0.25,0.5,0.75,1],"window":[1,10,30,60,120],
+ "thresholds":"170 equally spaced quantile levels from 0 to .9999 plus max + 1e-9, unique, >=, full trailing windows",
+ "validation_cap":2,"tie":"highest F1, fewest false starts, fewest FP, shortest window, shortest lag, smallest alpha, largest beta, highest threshold",
+ "alarm":"instant k=1. New rising edge within inclusive attack = hit; false if starts in normal time. No backdating. Missing score -> off. Alternate confirmation k selected from 2,3,5,10 at frozen threshold on validation, F1 then fewer false starts then shorter k under cap; carry missing binary state up to five seconds for dropout sensitivity.",
+ "metrics":"TP FP FN TN precision recall F1 FPR FNR AP and trapezoid AUC over finite scores, episode hits misses median delay, false starts per normal hour and normal occupation. Primary point denominator all rows. Matched median of differences on joint hits.",
+ "PCA":"full SVD 95% variance, mean squared reconstruction error. Standardized clipped inputs as P",
+ "IF":"Isolation Forest 200 trees, max_samples=256, all features, negative score_samples",
+ "seed":20261224,"bootstrap":2000,"blocks":"paired percentile 95%, attack gaps bisected vs fixed hours, attribute intact events to onset. No multiplicity correction; secondary exploratory",
+ "offsets":[-59,-30,-5,-1,0,1,5,30,59],
+ "stress":"5 paired runs each at 1% and 5%; additive Gaussian as legacy (train1 sigma>.2, excludes Lamp), Bernoulli dropout of final scores or raw rows with causal forward fill. Isolated tags 5% for P, three runs per tag. No tuning on test.",
+ "repeat":5
+}

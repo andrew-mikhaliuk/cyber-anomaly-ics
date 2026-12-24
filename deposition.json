@@ -1,0 +1,9 @@
+{
+ "title":"Attack detection using prediction residuals and process signal consistency — HAI 23.05 replication",
+ "version":"2.0.0",
+ "upload_type":"software",
+ "description":"Reanalysis of 38 labelled attacks. Original replication, validation grids, six detectors, alarm onsets, paired uncertainty, sensitivity experiments and reproducibility instructions. Raw HAI telemetry excluded.",
+ "creators":[{"name":"Mykhalyuk, A.","affiliation":"National University of Food Technologies","orcid":"0009-0004-7005-5864"},{"name":"Mirkevych, R.","affiliation":"National University of Food Technologies","orcid":"0009-0004-2796-9388"}],
+ "keywords":["HAI 23.05","anomaly detection","industrial control","alarm onset"],
+ "related_identifiers":[{"identifier":"https://github.com/icsdataset/hai","relation":"isDerivedFrom","scheme":"url"}]
+}
